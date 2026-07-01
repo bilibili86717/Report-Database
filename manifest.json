@@ -2,7 +2,7 @@
     "name": "三方检验报告查询系统",
     "short_name": "三方报告",
     "description": "三方检验报告数据查询系统，支持多维度筛选和全文搜索",
-    "start_url": "/",
+    "start_url": "./",
     "display": "standalone",
     "background_color": "#f5f5f5",
     "theme_color": "#1976d2",
@@ -29,6 +29,6 @@
     ],
     "categories": ["business", "utilities"],
     "lang": "zh-CN",
-    "scope": "/",
+    "scope": "./",
     "prefer_related_applications": false
 }

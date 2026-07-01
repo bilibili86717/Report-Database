@@ -3,15 +3,16 @@
  * 实现离线访问和资源缓存
  */
 
-const CACHE_NAME = 'third-party-reports-v1';
+const CACHE_NAME = 'third-party-reports-v2';
 const STATIC_ASSETS = [
-    '/',
-    '/index.html',
-    '/css/style.css',
-    '/js/app.js',
-    '/data/data.json',
-    '/manifest.json',
-    '/icons/icon.svg'
+    './',
+    './index.html',
+    './css/style.css',
+    './js/app.js',
+    './data/data.json',
+    './data/data.js',
+    './manifest.json',
+    './icons/icon.svg'
 ];
 
 // 安装事件 - 预缓存静态资源
